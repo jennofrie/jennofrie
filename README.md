@@ -208,3 +208,5 @@ STATUS ────────────────────────�
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:f85149&height=100&section=footer" width="100%"/>
 </div>
+
+<!-- profile README for github.com/jennofrie -->
