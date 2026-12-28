@@ -66,6 +66,10 @@ My technical focus spans these complementary offensive security areas:
   In-depth application security assessments, focusing on authentication, authorisation, access control and business logic vulnerabilities.  
   `eWPTXv3` · `WEB-RTA` · `API-RTA` · `CAPen`
 
+- **AI & Agentic AI Security**  
+  Offensive security testing and adversarial evaluation of AI/ML applications and agentic systems.  
+  `C-AgAIPen` · `AI-RTA`
+
 - **Independent Vulnerability Research**  
   Source-code and bytecode auditing security research, isolated laboratory validation, reproducible proof-of-concept development, technical documentation and responsible vulnerability disclosure.
 
@@ -113,6 +117,7 @@ Research contributions officially attributed to **Jennofrie Daguil** and my lega
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
 ![Web Application Security](https://img.shields.io/badge/Web_Application_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
 ![API Security](https://img.shields.io/badge/API_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
+![AI Security](https://img.shields.io/badge/AI_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
 ![Vulnerability Research](https://img.shields.io/badge/Vulnerability_Research-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
 ![Source Code Auditing](https://img.shields.io/badge/Source_Code_Auditing-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
 ![Windows Internals](https://img.shields.io/badge/Windows_Internals-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
