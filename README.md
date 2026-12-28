@@ -30,7 +30,7 @@
 
 ## Who am I
 
-I'm **Jennofrie Daguil** — also known by my research handle **Profex0r** — an offensive security practitioner, penetration tester and independent vulnerability researcher based in **Australia**.
+I'm **Jennofrie Daguil** (**Profex0r**) — an offensive security practitioner, penetration tester and independent vulnerability researcher based in **Australia**.
 
 I focus on identifying, validating and responsibly disclosing security vulnerabilities across modern software and enterprise technologies. My research has contributed to **19 published CVEs**, with official recognition through internationally recognised CVE Numbering Authorities (CNAs).
 
@@ -81,7 +81,7 @@ My technical focus spans these complementary offensive security areas:
 
 **19 published CVEs — Finder (17) & Reporter (2)**
 
-Research contributions officially attributed to **Jennofrie Daguil** and my legacy research handle, **Profex0r**.
+Research contributions officially attributed to **Jennofrie Daguil**.
 
 | CVE ID (Official Record) | Technical Write-up |
 |---|---|
