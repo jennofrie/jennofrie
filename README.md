@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=900&color=F85149&center=true&vCenter=true&width=640&lines=Offensive+Security+Engineer+%7C+Red+Team+Operator;Autonomous+Agent+Harnesses+%7C+C2+Frameworks;Windows+Internals+%7C+Payload+Engineering;I+don%27t+run+tools.+I+build+the+ones+you%27ll+fear.;Profexor+%E2%80%94+breaking+systems+since+2019)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=900&color=F85149&center=true&vCenter=true&width=640&lines=Offensive+Security+Practitioner+%7C+Penetration+Tester;Independent+Vulnerability+Researcher;19+Published+CVEs+%7C+5+Critical+%26+11+High+%28CVSS+v4.0%29;Red+Team+Operations+%7C+Web+%26+API+Application+Security;Profex0r+%E2%80%94+Vulnerability+Research+%26+Responsible+Disclosure)](https://github.com/jennofrie)
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 <div align="center">
 
-**[ WHOAMI ](#who-am-i) · [ ARSENAL ](#arsenal) · [ HARNESSES ](#autonomous-red-team-program) · [ TRADECRAFT ](#tradecraft) · [ METRICS ](#metrics) · [ CONNECT ](#connect)**
+**[ WHOAMI ](#who-am-i) · [ CVE RESEARCH ](#published-cve-contributions) · [ DOMAINS ](#technical-focus--certifications) · [ TRADECRAFT ](#tradecraft) · [ METRICS ](#metrics) · [ CONNECT ](#connect)**
 
 </div>
 
@@ -30,11 +30,9 @@
 
 ## Who am I
 
-I'm **Profexor** — an offensive security engineer based in **Australia**, operating since **2019**. I build the tooling that red teams end up relying on: C2 frameworks, Windows implants, payload obfuscators, and fully autonomous agent harnesses that run entire attack chains without a human on the keyboard.
+I'm **Jennofrie Daguil** — also known by my research handle **Profex0r** — an offensive security practitioner, penetration tester and independent vulnerability researcher based in **Australia**.
 
-My doctrine is simple: if it can be done manually, it can be automated — and if it can be automated, it can be weaponized into a pipeline. Every engagement technique I use gets distilled into code, tested against deterministic baselines, and shipped as a tool.
-
-On the defensive side of the coin, I build network security monitors and clinical-grade AI platforms — because understanding how to break a system is only half the craft. The other half is knowing exactly what it takes to hold one.
+I focus on identifying, validating and responsibly disclosing security vulnerabilities across modern software and enterprise technologies. My research has contributed to **19 published CVEs**, with official recognition through internationally recognised CVE Numbering Authorities (CNAs).
 
 > *"Life is but a walking shadow — so I make sure mine is the one standing behind your firewall."*
 
@@ -42,96 +40,66 @@ On the defensive side of the coin, I build network security monitors and clinica
 
 ---
 
-## Arsenal
+## Vulnerability Research Highlights
 
-> Public offensive tooling. Every one of these was built to solve a real problem in a real engagement or lab.
+- **19 published CVE contributions**
+- **5 Critical** and **11 High-severity** vulnerabilities (CVSS 4.0)
+- **84.2%** of published findings rated High or Critical
+- Highest CVSS scores: **9.8 (v3.1)** and **9.3 (v4.0)**
+- Research spanning **web applications**, **authentication frameworks**, **Industrial Control Systems (ICS)**, **SCADA** and **IoT** platforms
 
-<br/>
-
-<table width="100%">
-<tr>
-<td width="25%" valign="top">
-
-**[djin](https://github.com/jennofrie/djin)**
-
-Minimal Python C2 framework for authorized penetration testing engagements. Lean, extensible, and built to be operated — not just demoed.
-
-`Python` `C2` `Pentest`
-
-</td>
-<td width="25%" valign="top">
-
-**[hardened-rat-ctf](https://github.com/jennofrie/hardened-rat-ctf)**
-
-Advanced Windows RAT for CTF competition environments. XOR string obfuscation, API obfuscation, RC4-encrypted C2 channel, anti-analysis techniques, thread-safe keylogger.
-
-`Rust` `Windows` `Anti-Analysis` `RC4`
-
-</td>
-<td width="25%" valign="top">
-
-**[vanta-dashboard](https://github.com/jennofrie/vanta-dashboard)**
-
-VANTA — cross-platform local network security monitor. Electron + React. Watches the wire so you see the intrusion before it becomes an incident.
-
-`TypeScript` `Electron` `Blue Team`
-
-</td>
-<td width="25%" valign="top">
-
-**[shell-Ender](https://github.com/jennofrie/shell-Ender)**
-
-Go tooling that detects malicious reverse shell connections on the host — built to kill the exact class of payloads my other tools deliver.
-
-`Go` `Detection` `Defense`
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>▼ Full payload-engineering index (click to expand)</b></summary>
-
-<br/>
-
-| Tool | What it does | Lang |
-|---|---|---|
-| **[fl4r3Obfus](https://github.com/jennofrie/fl4r3Obfus)** | Obfuscates known PowerShell reverse-shell payloads past signature detection | Bash |
-| **[Shell-Zone](https://github.com/jennofrie/Shell-Zone)** | Collection of reverse shells across languages and transports | Multi |
-| **[Cbackdoor](https://github.com/jennofrie/Cbackdoor)** | Reverse shell in C with registry persistence | C |
-| **[flareRevShell](https://github.com/jennofrie/flareRevShell)** | Reverse shell payload in C# — pairs with nc/ncat listener | C# |
-| **[aesBinder](https://github.com/jennofrie/aesBinder)** | Binds two executables into one — payload rides a legitimate host binary | Python |
-| **[Sentinel-Core](https://github.com/jennofrie/Sentinel-Core)** | Rust security core — active development | Rust |
-
-</details>
+Full technical write-ups: **[profexer.cloud/blog](https://profexer.cloud/blog/)**
 
 <br/>
 
 ---
 
-## Autonomous Red Team Program
+## Technical Focus & Certifications
 
-> Private R&D. This is where the manual tradecraft above gets compiled into machines that hack on their own.
+My technical focus spans these complementary offensive security areas:
+
+- **Red Team Operations & Active Directory**  
+  Internal network security assessments, Active Directory attack-path analysis, multi-cloud security and practical enterprise adversary simulations.  
+  `C-ADPenX` · `AD-RTS` · `eCPPTv3` · `CRTA` · `MCRTA`
+
+- **Web & API Application Security**  
+  In-depth application security assessments, focusing on authentication, authorisation, access control and business logic vulnerabilities.  
+  `eWPTXv3` · `WEB-RTA` · `API-RTA` · `CAPen`
+
+- **Independent Vulnerability Research**  
+  Source-code and bytecode auditing security research, isolated laboratory validation, reproducible proof-of-concept development, technical documentation and responsible vulnerability disclosure.
 
 <br/>
 
-```
-PROGRAM ─────────────────────────────────────────────────────────────────────
+---
 
-  OCO-AI          Offensive Cognitive Operations — agentic red team harness
-  HTB             Performance-first deterministic agent harness for
-                  authorized HackTheBox machines and challenges
-  htb-challenge   Autonomous agent harness — challenge-scale operations
-  RastaLabs       Active campaign against HTB RastaLabs — full AD range
-  LLM-TRAINING    Local model training pipeline purpose-built for
-  REDTEAM         red team task specialization
+## Published CVE Contributions
 
-STATUS ──────────────────────────────────────────────────────────────────────
+**19 published CVEs — Finder (17) & Reporter (2)**
 
-  Baselines ....... deterministic, reproducible, green
-  Piloting ........ human-supervised autonomy, full audit ledger
-  Doctrine ........ automate everything worth repeating — then document it
-```
+Research contributions officially attributed to **Jennofrie Daguil** and my legacy research handle, **Profex0r**.
+
+| CVE ID (Official Record) | Technical Write-up |
+|---|---|
+| [CVE-2026-158826](https://www.cve.org/CVERecord?id=CVE-2026-158826) | [Technical write-up](https://profexer.cloud/blog/cve-2026-158826/) |
+| [CVE-2026-159417](https://www.cve.org/CVERecord?id=CVE-2026-159417) | [Technical write-up](https://profexer.cloud/blog/cve-2026-159417/) |
+| [CVE-2026-159420](https://www.cve.org/CVERecord?id=CVE-2026-159420) | [Technical write-up](https://profexer.cloud/blog/cve-2026-159420/) |
+| [CVE-2026-159421](https://www.cve.org/CVERecord?id=CVE-2026-159421) | [Technical write-up](https://profexer.cloud/blog/cve-2026-159421/) |
+| [CVE-2026-160219](https://www.cve.org/CVERecord?id=CVE-2026-160219) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160219/) |
+| [CVE-2026-160237](https://www.cve.org/CVERecord?id=CVE-2026-160237) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160237/) |
+| [CVE-2026-160445](https://www.cve.org/CVERecord?id=CVE-2026-160445) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160445/) |
+| [CVE-2026-160446](https://www.cve.org/CVERecord?id=CVE-2026-160446) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160446/) |
+| [CVE-2026-160551](https://www.cve.org/CVERecord?id=CVE-2026-160551) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160551/) |
+| [CVE-2026-160552](https://www.cve.org/CVERecord?id=CVE-2026-160552) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160552/) |
+| [CVE-2026-160553](https://www.cve.org/CVERecord?id=CVE-2026-160553) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160553/) |
+| [CVE-2026-160554](https://www.cve.org/CVERecord?id=CVE-2026-160554) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160554/) |
+| [CVE-2026-160555](https://www.cve.org/CVERecord?id=CVE-2026-160555) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160555/) |
+| [CVE-2026-160556](https://www.cve.org/CVERecord?id=CVE-2026-160556) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160556/) |
+| [CVE-2026-160557](https://www.cve.org/CVERecord?id=CVE-2026-160557) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160557/) |
+| [CVE-2026-160558](https://www.cve.org/CVERecord?id=CVE-2026-160558) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160558/) |
+| [CVE-2026-160559](https://www.cve.org/CVERecord?id=CVE-2026-160559) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160559/) |
+| [CVE-2026-160560](https://www.cve.org/CVERecord?id=CVE-2026-160560) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160560/) |
+| [CVE-2026-160561](https://www.cve.org/CVERecord?id=CVE-2026-160561) | [Technical write-up](https://profexer.cloud/blog/cve-2026-160561/) |
 
 <br/>
 
@@ -141,14 +109,16 @@ STATUS ────────────────────────�
 
 <div align="center">
 
-![C2 Development](https://img.shields.io/badge/C2_Development-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Windows Internals](https://img.shields.io/badge/Windows_Internals-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
+![Red Team Operations](https://img.shields.io/badge/Red_Team_Operations-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
+![Web Application Security](https://img.shields.io/badge/Web_Application_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
+![API Security](https://img.shields.io/badge/API_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
+![Vulnerability Research](https://img.shields.io/badge/Vulnerability_Research-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
+![Source Code Auditing](https://img.shields.io/badge/Source_Code_Auditing-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
+![Windows Internals](https://img.shields.io/badge/Windows_Internals-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
 ![Payload Obfuscation](https://img.shields.io/badge/Payload_Obfuscation-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Anti-Analysis](https://img.shields.io/badge/Anti--Analysis-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Agent Harnesses](https://img.shields.io/badge/Agent_Harnesses-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
 ![Detection Engineering](https://img.shields.io/badge/Detection_Engineering-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![LLM Fine-Tuning](https://img.shields.io/badge/LLM_Fine--Tuning-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
+![ICS Security](https://img.shields.io/badge/ICS_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
 
 <br/>
 
@@ -175,7 +145,7 @@ STATUS ────────────────────────�
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=jennofrie&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=f85149&icon_color=f85149&text_color=c9d1d9"/>
 &nbsp;
-<img height="165" src="https://streak-stats.demolab.com?user=jennofrie&theme=github-dark-blue&hide_border=true&background=0D1117&ring=f85149&fire=f85149&currStreakLabel=f85149"/>
+<img src="https://streak-stats.demolab.com?user=jennofrie&theme=github-dark-blue&hide_border=true&background=0D1117&ring=f85149&fire=f85149&currStreakLabel=f85149" height="165"/>
 
 <br/><br/>
 
@@ -195,6 +165,8 @@ STATUS ────────────────────────�
 
 <div align="center">
 
+[![Website](https://img.shields.io/badge/profexer.cloud-0d1117?style=flat-square&logo=googlechrome&logoColor=f85149)](https://profexer.cloud)
+&nbsp;
 [![Portfolio](https://img.shields.io/badge/profexor2.netlify.app-0d1117?style=flat-square&logo=netlify&logoColor=f85149)](https://profexor2.netlify.app)
 &nbsp;
 [![Web3](https://img.shields.io/badge/refyn.eth-0d1117?style=flat-square&logo=ethereum&logoColor=58a6ff)](https://www.refyn.eth)
