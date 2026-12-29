@@ -64,7 +64,7 @@ Full technical write-ups: **[profexer.cloud/blog](https://profexer.cloud/blog/)*
 |---|---|---|
 | [CVE-2026-160838](https://www.cve.org/CVERecord?id=CVE-2026-160838) | [madong-admin-saas](https://profexer.cloud/blog/cve-2026-160838/) — Menu delete missing permission (`CWE-862` · **7.1 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) |
 | [CVE-2026-160839](https://www.cve.org/CVERecord?id=CVE-2026-160839) | [madong-admin](https://profexer.cloud/blog/cve-2026-160839/) — Unauthenticated config secret read (`CWE-862` · **8.7 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) |
-| [CVE-2026-160840](https://www.cve.org/CVERecord?id=CVE-2026-160840) | [FS PBX](https://profexer.cloud/blog/cve-2026-160840/) · **[PoC repo](https://github.com/jennofrie/CVE-2026-160840-PoC)** — Cross-tenant bulk domain deletion (`CWE-862` · **7.2 High**) | [Network & Comms](https://profexer.cloud/blog/?domain=network-comms) |
+| [CVE-2026-160840](https://www.cve.org/CVERecord?id=CVE-2026-160840) | [FS PBX](https://profexer.cloud/blog/cve-2026-160840/) — Cross-tenant bulk domain deletion (`CWE-862` · **7.2 High**) | [Network & Comms](https://profexer.cloud/blog/?domain=network-comms) |
 | [CVE-2026-160845](https://www.cve.org/CVERecord?id=CVE-2026-160845) | [kafe2](https://profexer.cloud/blog/cve-2026-160845/) — Unsafe CWD YAML config deserialization (`CWE-502` · **8.5 High**) | [Scientific & Data](https://profexer.cloud/blog/?domain=scientific-data) |
 | [CVE-2026-160846](https://www.cve.org/CVERecord?id=CVE-2026-160846) | [CellProfiler](https://profexer.cloud/blog/cve-2026-160846/) — joblib classifier deserialization (`CWE-502` · **8.5 High**) | [Scientific & Data](https://profexer.cloud/blog/?domain=scientific-data) |
 | [CVE-2026-160551](https://www.cve.org/CVERecord?id=CVE-2026-160551) | [SadFile](https://profexer.cloud/blog/cve-2026-160551/) — islogin() execution-after-redirect bypass (`CWE-698` · **9.3 Critical**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) |
@@ -86,10 +86,6 @@ Full technical write-ups: **[profexer.cloud/blog](https://profexer.cloud/blog/)*
 | [CVE-2026-159420](https://www.cve.org/CVERecord?id=CVE-2026-159420) | [Convex Auth](https://profexer.cloud/blog/cve-2026-159420/) — Sign-in rate-limit key bypass (`CWE-307` · **9.1 Critical**) | [Auth & Identity](https://profexer.cloud/blog/?domain=auth-identity) |
 | [CVE-2026-159421](https://www.cve.org/CVERecord?id=CVE-2026-159421) | [Convex Auth](https://profexer.cloud/blog/cve-2026-159421/) — OTP brute-force unbound lookup (`CWE-307` · **9.1 Critical**) | [Auth & Identity](https://profexer.cloud/blog/?domain=auth-identity) |
 | [CVE-2026-158826](https://www.cve.org/CVERecord?id=CVE-2026-158826) | [Flextype CMS](https://profexer.cloud/blog/cve-2026-158826/) — Entries REST API incorrect authorization (`CWE-863` · **5.3 Medium**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) |
-
-<br/>
-
-> **Public GitHub PoC repository:** [jennofrie/CVE-2026-160840-PoC](https://github.com/jennofrie/CVE-2026-160840-PoC) — standalone PoC script, self-contained loopback Docker lab setup, verified reproduction steps, observed output and upstream fix analysis for **CVE-2026-160840** (FS PBX cross-tenant domain deletion, fixed in `v2.4.0`). Licensed under MIT.
 
 <br/>
 
@@ -180,8 +176,6 @@ Upgrade with `npm install @convex-dev/auth@^0.0.98` and use high-entropy custom 
 
 > Proof-of-concept demonstrations, exploitation walkthroughs and complete technical write-ups for all 24 published CVEs are hosted on my research site — **[profexer.cloud](https://profexer.cloud/)**. Open any CVE from the table above or browse the **[CVE blog](https://profexer.cloud/blog/)** by technology domain.
 
-- **Public PoC on GitHub (FS PBX):** **[github.com/jennofrie/CVE-2026-160840-PoC](https://github.com/jennofrie/CVE-2026-160840-PoC)** — dedicated public repository for the `CVE-2026-160840` standalone PoC and verified Docker lab reproduction.
-
 <br/>
 
 ---
@@ -265,7 +259,7 @@ My technical focus spans these complementary offensive security areas:
 | **Authentication & Identity Frameworks** | **3 Critical advisories** in `@convex-dev/auth` (`9.3`, `9.1` and `9.1` CVSS v4.0) — GHSA-tracked and fixed upstream. Full technical write-ups included [above](#convex-auth-technical-write-ups). |
 | **Web, SaaS & API Applications** | **10 published CVEs** including Critical execution-after-redirect authentication bypass in SadFile (`9.3`), payment callback forgery in L-Shop, and multi-tenant admin authorization flaws. [Browse domain →](https://profexer.cloud/blog/?domain=web-api) |
 | **ICS / SCADA & Industrial** | **4 published CVEs** across ScadaBR, PyScada and OSHMI (substation HMI) — SSRF, group-permission write bypass, double-decode file read and blind SQL injection. [Browse domain →](https://profexer.cloud/blog/?domain=ics-scada) |
-| **IoT, VoIP & Network Services** | **5 published CVEs** spanning iot-master credential-reset and upload flaws, FS PBX cross-tenant domain deletion (with [public PoC repo](https://github.com/jennofrie/CVE-2026-160840-PoC)), brook-web proxy backend exposure and omxremote traversal. [Browse IoT](https://profexer.cloud/blog/?domain=iot-embedded) · [Browse Network/VoIP](https://profexer.cloud/blog/?domain=network-comms) |
+| **IoT, VoIP & Network Services** | **5 published CVEs** spanning iot-master credential-reset and upload flaws, FS PBX cross-tenant domain deletion, brook-web proxy backend exposure and omxremote traversal. [Browse IoT](https://profexer.cloud/blog/?domain=iot-embedded) · [Browse Network/VoIP](https://profexer.cloud/blog/?domain=network-comms) |
 | **Scientific & Data Software** | **2 published CVEs** (both `8.5` High CVSS v4.0) — unsafe YAML `ConfigLoader` code execution in kafe2 and `joblib.load` model deserialization code execution in CellProfiler. [Browse domain →](https://profexer.cloud/blog/?domain=scientific-data) |
 
 <br/>
