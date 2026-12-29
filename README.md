@@ -194,7 +194,7 @@ My technical focus spans these complementary offensive security areas:
 
 - **AI & Agentic AI Security**  
   Offensive security testing and adversarial evaluation of AI/ML applications and agentic systems.  
-  `C-AgAIPen` · `AI-RTA`
+  `C-AgAIPen` · `AI-RTA` · `OCO-AI`
 
 - **Independent Vulnerability Research**  
   Source-code and bytecode auditing security research, isolated laboratory validation, reproducible proof-of-concept development, technical documentation and responsible vulnerability disclosure.
