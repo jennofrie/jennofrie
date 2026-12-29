@@ -22,7 +22,7 @@
 
 <div align="center">
 
-**[ WHOAMI ](#who-am-i) · [ IMPACT ](#research-impact) · [ CVES ](#published-cve-contributions) · [ CONVEX ](#convex-auth-technical-write-ups) · [ DOMAINS ](#technical-focus--certifications) · [ WRITE-UPS ](#full-write-ups-and-poc) · [ CONNECT ](#connect)**
+**[ WHOAMI ](#who-am-i) · [ IMPACT ](#research-impact) · [ CVES ](#published-cve-contributions) · [ DOMAINS ](#technical-focus--certifications) · [ WRITE-UPS ](#full-write-ups-and-poc) · [ CONNECT ](#connect)**
 
 </div>
 
