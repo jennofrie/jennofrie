@@ -129,7 +129,7 @@ Upgrade with `npm install @convex-dev/auth@^0.0.98` and use high-entropy custom 
 
 ## Certifications
 
-Each entry links to the issuer's own verification page. Two issuers have no per-certificate URL. For SecOps Group certificates, enter the certificate ID and the first name **Jennofrie** at the validation page.
+Each entry links to the issuer's own verification page. For SecOps Group certificates, enter the certificate ID and the first name **Jennofrie** at the validation page.
 
 | Credential | Issuer | Verify |
 |---|---|---|
@@ -147,6 +147,16 @@ Each entry links to the issuer's own verification page. Two issuers have no per-
 |---|---|---|
 | Certified Agentic AI Pentester (C-AgAIPen) | The SecOps Group | [pentestingexams.com](https://pentestingexams.com/certificate-validation/), ID 12246112 |
 | Offensive Cyber Operations with AI (OCO-AI) | CyberWarFare Labs | [labs.cyberwarfare.live](https://labs.cyberwarfare.live/credential/achievement/6b21ca21f35c64680ada0188) |
+
+**Pro Lab certificates of completion**
+
+Hack The Box Pro Labs are multi-host enterprise networks completed end to end. Hack The Box issues certificates of completion for them, not certifications. Verify at [hackthebox.com/certificates](https://www.hackthebox.com/certificates) with the certificate ID.
+
+| Pro Lab | Issuer | Certificate ID |
+|---|---|---|
+| RastaLabs | Hack The Box | HTBCERT-296A651CA8 |
+| Dante | Hack The Box | HTBCERT-03F5810A25 |
+| Mythical | Hack The Box | HTBCERT-9C333C784A |
 
 ---
 
