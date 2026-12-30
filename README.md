@@ -10,8 +10,8 @@ Offensive security practitioner and independent vulnerability researcher based i
 ## Highlights
 
 - **28 published CVEs** (VulnCheck CNA, December 2026). Credited as finder on 25 and reporter on 3.
-- **5 Critical, 19 High, 4 Medium** by CVSS v4.0, so 85.7% are High or Critical. Highest scores: 9.3 (v4.0) and 9.8 (v3.1), on CVE-2026-160551 and CVE-2026-160555.
-- **3 Critical advisories in Convex Auth** (`@convex-dev/auth`), all fixed upstream by the maintainer in 0.0.98 to 0.0.100.
+- **5 Critical, 19 High, 4 Medium** by CVSS v4.0, as scored by the CNA. Highest scores: 9.3 (v4.0) and 9.8 (v3.1), on CVE-2026-160551 and CVE-2026-160555.
+- **3 Critical CVEs in Convex Auth** (`@convex-dev/auth`), credited as reporter. The maintainer fixed all three upstream in 0.0.98 to 0.0.100.
 - **4 CVEs in ICS/SCADA software:** ScadaBR, PyScada and OSHMI (substation HMI).
 - **5 code-execution CVEs (CWE-502) in scientific and ML software:** ModelScope, SpeechBrain, CellProfiler, OCELOT and kafe2. The pattern behind them: [Model files are code](https://profexer.cloud/research/model-files-are-code/).
 
