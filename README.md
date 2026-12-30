@@ -1,101 +1,68 @@
-<div align="center">
-  <img src="./banner.gif" width="100%"/>
-</div>
+# Jennofrie Daguil (Profex0r)
 
-<br/>
+Offensive security practitioner and independent vulnerability researcher based in Australia.
+**28 published CVEs** through the VulnCheck CNA, across authentication libraries, ICS/SCADA software, scientific and ML model loaders, and web/API platforms.
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=900&color=F85149&center=true&vCenter=true&width=640&lines=Offensive+Security+Practitioner+%7C+Penetration+Tester;Independent+Vulnerability+Researcher;24+Published+CVEs+%7C+5+Critical+%26+16+High+%28CVSS+v4.0%29;Red+Team+Operations+%7C+Web+%26+API+Application+Security;Profex0r+%E2%80%94+Vulnerability+Research+%26+Responsible+Disclosure)](https://github.com/jennofrie)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=jennofrie&style=flat-square&label=profile+views&labelColor=0d1117&color=f85149"/>
-&nbsp;
-<img src="https://img.shields.io/github/followers/jennofrie?style=flat-square&labelColor=0d1117&color=f85149&logo=github&label=followers"/>
-&nbsp;
-<img src="https://img.shields.io/badge/published_CVEs-24-f85149?style=flat-square&labelColor=0d1117&color=f85149"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-**[ WHOAMI ](#who-am-i) · [ IMPACT ](#research-impact) · [ CVES ](#published-cve-contributions) · [ DOMAINS ](#technical-focus--certifications) · [ WRITE-UPS ](#full-write-ups-and-poc) · [ CONNECT ](#connect)**
-
-</div>
+[profexer.cloud](https://profexer.cloud) · [All CVEs](https://profexer.cloud/cves) · [Credentials](https://profexer.cloud/credentials) · [Disclosure policy](https://profexer.cloud/disclosure) · [LinkedIn](https://www.linkedin.com/in/jennofrie-daguil-194198398)
 
 ---
 
-## Who am I
+## Highlights
 
-I'm **Jennofrie Daguil** (**Profex0r**) — an offensive security practitioner, penetration tester and independent vulnerability researcher based in **Australia**.
-
-I focus on identifying, validating and responsibly disclosing security vulnerabilities across modern software and enterprise technologies. My research has contributed to **24 published CVEs**, with official recognition through internationally recognised CVE Numbering Authorities (CNAs).
-
-> *"Life is but a walking shadow — so I make sure mine is the one standing behind your firewall."*
-
-<br/>
+- **28 published CVEs** (VulnCheck CNA, December 2026). Credited as finder on 25 and reporter on 3.
+- **5 Critical, 19 High, 4 Medium** by CVSS v4.0, so 85.7% are High or Critical. Highest scores: 9.3 (v4.0) and 9.8 (v3.1), on CVE-2026-160551 and CVE-2026-160555.
+- **3 Critical advisories in Convex Auth** (`@convex-dev/auth`), all fixed upstream by the maintainer in 0.0.98 to 0.0.100.
+- **4 CVEs in ICS/SCADA software:** ScadaBR, PyScada and OSHMI (substation HMI).
+- **5 code-execution CVEs (CWE-502) in scientific and ML software:** ModelScope, SpeechBrain, CellProfiler, OCELOT and kafe2.
 
 ---
 
-## Vulnerability Research Highlights
+## Published CVEs
 
-- **24 published CVE contributions**
-- **5 Critical** and **16 High-severity** vulnerabilities (CVSS 4.0)
-- **87.5%** of published findings rated High or Critical
-- Highest CVSS scores: **9.8 (v3.1)** and **9.3 (v4.0)**
-- Research spanning **web applications**, **authentication frameworks**, **Industrial Control Systems (ICS)**, **SCADA**, **IoT** platforms, **VoIP/PBX** systems and **scientific software**
+Sorted by CVSS v4.0 score. Scores, CWEs and credits come from the official CVE records. Each record links to the CNA advisory.
 
-Full technical write-ups: **[profexer.cloud/blog](https://profexer.cloud/blog/)**
+| CVE | Product | Finding | CWE | CVSS v4.0 | CVSS v3.1 | Fix status | Write-up · repo | Record |
+|---|---|---|---|---|---|---|---|---|
+| CVE-2026-159417 ¹ | Convex Auth | Cross-channel OTP account takeover | CWE-287 | **9.3** Critical | 9.1 Critical | Fixed in 0.0.99 | [write-up](https://profexer.cloud/blog/cve-2026-159417/) · [repo](https://github.com/jennofrie/CVE-2026-159417) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-159417) · [VulnCheck](https://www.vulncheck.com/advisories/convex-auth-before-0.0.99-account-takeover-via-phone-sign-in-provider) |
+| CVE-2026-160551 | SadFile | islogin() execution-after-redirect auth bypass | CWE-698 | **9.3** Critical | 9.8 Critical | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160551/) · [repo](https://github.com/jennofrie/CVE-2026-160551) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160551) · [VulnCheck](https://www.vulncheck.com/advisories/sadfile-through-2.0-authentication-bypass-via-islogin-execution-after-redirect) |
+| CVE-2026-160555 | brook-web | Unauthenticated OS command injection | CWE-78 | **9.3** Critical | 9.8 Critical | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160555/) · [repo](https://github.com/jennofrie/CVE-2026-160555) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160555) · [VulnCheck](https://www.vulncheck.com/advisories/brook-web-through-1.1-unauthenticated-os-command-injection-via-api-addport) |
+| CVE-2026-159420 | Convex Auth | Sign-in rate-limit key bypass | CWE-307 | **9.1** Critical | 7.4 High | Fixed in 0.0.100 | [write-up](https://profexer.cloud/blog/cve-2026-159420/) · [repo](https://github.com/jennofrie/CVE-2026-159420) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-159420) · [VulnCheck](https://www.vulncheck.com/advisories/convex-auth-before-0.0.100-sign-in-rate-limit-bypass-via-password-email-codes) |
+| CVE-2026-159421 | Convex Auth | Verification-code brute force (unbound lookup) | CWE-307 | **9.1** Critical | 7.4 High | Fixed in 0.0.98; complete in 0.0.100 ² | [write-up](https://profexer.cloud/blog/cve-2026-159421/) · [repo](https://github.com/jennofrie/CVE-2026-159421) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-159421) · [VulnCheck](https://www.vulncheck.com/advisories/convex-auth-0.0.25-before-0.0.98-account-takeover-via-verification-code-brute-force) |
+| CVE-2026-160556 | omxremote | Path traversal file deletion | CWE-22 | **8.8** High | 9.1 Critical | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160556/) · [repo](https://github.com/jennofrie/CVE-2026-160556) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160556) · [VulnCheck](https://www.vulncheck.com/advisories/omxremote-through-0.2.0-path-traversal-via-file-parameter-in-remove) |
+| CVE-2026-160237 | PwnDrop | WebDAV PUT file truncation, missing authorisation | CWE-862 | **8.8** High | 8.2 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160237/) · [repo](https://github.com/jennofrie/CVE-2026-160237) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160237) · [VulnCheck](https://www.vulncheck.com/advisories/pwndrop-through-1.0.1-missing-authorization-via-webdav-put-file-truncation) |
+| CVE-2026-160445 | Mouthful | Password login bypass on OAuth-only instances | CWE-287 | **8.8** High | 8.2 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160445/) · [repo](https://github.com/jennofrie/CVE-2026-160445) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160445) · [VulnCheck](https://www.vulncheck.com/advisories/mouthful-1.1.1-through-1.2.0-authentication-bypass-via-password-login-on-oauth-only-instances) |
+| CVE-2026-160553 | Gossa | Hidden dotfile protection bypass via /rpc | CWE-41 | **8.8** High | 8.2 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160553/) · [repo](https://github.com/jennofrie/CVE-2026-160553) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160553) · [VulnCheck](https://www.vulncheck.com/advisories/gossa-through-1.1.2-hidden-file-protection-bypass-via-rpc-path) |
+| CVE-2026-160560 | iot-master | Arbitrary account password reset | CWE-862 | **8.7** High | 8.8 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160560/) · [repo](https://github.com/jennofrie/CVE-2026-160560) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160560) · [VulnCheck](https://www.vulncheck.com/advisories/iot-master-0.7.0-missing-authorization-via-post-api-password-id) |
+| CVE-2026-160446 | L-Shop | Payment callback forgery | CWE-345 | **8.7** High | 7.5 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160446/) · [repo](https://github.com/jennofrie/CVE-2026-160446) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160446) · [VulnCheck](https://www.vulncheck.com/advisories/l-shop-1.0.0-beta2-payment-callback-forgery-via-disabled-robokassa-payer) |
+| CVE-2026-160552 | canSnippet | Blind SQL injection via tags | CWE-89 | **8.7** High | 7.5 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160552/) · [repo](https://github.com/jennofrie/CVE-2026-160552) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160552) · [VulnCheck](https://www.vulncheck.com/advisories/cansnippet-through-2.0.0-sql-injection-via-tag-parameter-in-tags-php) |
+| CVE-2026-160554 | ZanborPanel | SQL injection in Zarinpal callback | CWE-89 | **8.7** High | 7.5 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160554/) · [repo](https://github.com/jennofrie/CVE-2026-160554) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160554) · [VulnCheck](https://www.vulncheck.com/advisories/zanborpanel-through-2.5-sql-injection-via-code-parameter-in-callback-zarinpal-php) |
+| CVE-2026-160558 | OSHMI | Local file read via file: scheme bypass | CWE-180 | **8.7** High | 7.5 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160558/) · [repo](https://github.com/jennofrie/CVE-2026-160558) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160558) · [VulnCheck](https://www.vulncheck.com/advisories/oshmi-through-6.32-local-file-read-via-file-scheme-bypass-in-proxy-php) |
+| CVE-2026-160839 | madong-admin | Unauthenticated config secret read | CWE-862 | **8.7** High | 7.5 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160839/) · [repo](https://github.com/jennofrie/CVE-2026-160839) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160839) · [VulnCheck](https://www.vulncheck.com/advisories/madong-admin-through-5.1.6-missing-authorization-via-system-config-group-group-code) |
+| CVE-2026-160845 | kafe2 | Code execution via unsafe YAML config loading | CWE-502 | **8.5** High | 7.8 High | Fix committed, not yet released ³ | [write-up](https://profexer.cloud/blog/cve-2026-160845/) · [repo](https://github.com/jennofrie/CVE-2026-160845) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160845) · [VulnCheck](https://www.vulncheck.com/advisories/kafe2-through-2.11.0-code-execution-via-unsafe-yaml-loading-of-kafe2-yml) |
+| CVE-2026-160846 | CellProfiler | Code execution via classifier model file | CWE-502 | **8.5** High | 7.8 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160846/) · [repo](https://github.com/jennofrie/CVE-2026-160846) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160846) · [VulnCheck](https://www.vulncheck.com/advisories/cellprofiler-through-4.2.9-code-execution-via-filterobjects-classifier-model-file) |
+| CVE-2026-161562 | ModelScope | Unsafe deserialisation of MTCNN .npy weights | CWE-502 | **8.5** High | 7.8 High | No fix listed on record | pending | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-161562) · [VulnCheck](https://www.vulncheck.com/advisories/modelscope-through-1.40.3-unsafe-deserialization-via-mtcnn-npy-model-weights) |
+| CVE-2026-161564 | SpeechBrain | Unsafe deserialisation in k-means checkpoint loader | CWE-502 | **8.5** High | 7.8 High | No fix listed on record | pending | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-161564) · [VulnCheck](https://www.vulncheck.com/advisories/speechbrain-through-1.1.2-unsafe-deserialization-via-minibatchkmeanssklearn-checkpoint-loader) |
+| CVE-2026-161565 | OCELOT | Unsafe deserialisation of .npz field files | CWE-502 | **8.5** High | 7.8 High | No fix listed on record | pending | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-161565) · [VulnCheck](https://www.vulncheck.com/advisories/ocelot-through-26.6.1-unsafe-deserialization-via-read-field-file-npz-files) |
+| CVE-2026-160219 | ScadaBR | HTTP Retriever SSRF | CWE-918 | **8.3** High | 7.7 High | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160219/) · [repo](https://github.com/jennofrie/CVE-2026-160219) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160219) · [VulnCheck](https://www.vulncheck.com/advisories/scadabr-through-1.2.0-ssrf-via-datasourceeditdwr-http-retriever-test-methods) |
+| CVE-2026-160840 | FS PBX | Cross-tenant bulk domain deletion | CWE-862 | **7.2** High | 8.1 High | Fixed in 2.4.0 | [write-up](https://profexer.cloud/blog/cve-2026-160840/) · [repo](https://github.com/jennofrie/CVE-2026-160840-PoC) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160840) · [VulnCheck](https://www.vulncheck.com/advisories/fs-pbx-before-2.4.0-missing-authorization-via-api-domains-bulk-delete) |
+| CVE-2026-160557 | PyScada | Group-permission write bypass | CWE-862 | **7.1** High | 6.5 Medium | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160557/) · [repo](https://github.com/jennofrie/CVE-2026-160557) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160557) · [VulnCheck](https://www.vulncheck.com/advisories/pyscada-through-0.8.3-missing-authorization-via-form-write-property2) |
+| CVE-2026-160838 | madong-admin-saas | Menu delete missing authorisation | CWE-862 | **7.1** High | 6.5 Medium | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160838/) · [repo](https://github.com/jennofrie/CVE-2026-160838) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160838) · [VulnCheck](https://www.vulncheck.com/advisories/madong-admin-saas-through-5.2.1-missing-authorization-via-delete-adminapi-system-menu-id) |
+| CVE-2026-160561 | iot-master | Unauthenticated file upload | CWE-306 | **6.9** Medium | 6.5 Medium | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160561/) · [repo](https://github.com/jennofrie/CVE-2026-160561) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160561) · [VulnCheck](https://www.vulncheck.com/advisories/iot-master-0.7.0-unauthenticated-file-upload-via-post-api-upload) |
+| CVE-2026-160559 | OSHMI | Blind SQL injection in tagfind | CWE-89 | **6.9** Medium | 5.3 Medium | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-160559/) · [repo](https://github.com/jennofrie/CVE-2026-160559) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-160559) · [VulnCheck](https://www.vulncheck.com/advisories/oshmi-through-6.32-sql-injection-via-q-parameter-in-tagfind-php) |
+| CVE-2026-158826 ¹ | Flextype CMS | Entries REST API incorrect authorisation | CWE-863 | **5.3** Medium | 5.4 Medium | No fix listed on record | [write-up](https://profexer.cloud/blog/cve-2026-158826/) · [repo](https://github.com/jennofrie/cve-2026-158826) | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-158826) · [VulnCheck](https://www.vulncheck.com/advisories/flextype-cms-through-1.0.0-alpha.3-incorrect-authorization-via-entries-rest-api) |
+| CVE-2026-161563 | MyBibliotheca | SSRF via redirect in cover replacement | CWE-918 | **5.3** Medium | 4.3 Medium | No fix listed on record | pending | [cve.org](https://www.cve.org/CVERecord?id=CVE-2026-161563) · [VulnCheck](https://www.vulncheck.com/advisories/mybibliotheca-through-3.0.4-ssrf-via-redirect-in-replace-cover-new-cover-url) |
 
-<br/>
-
----
-
-## Published CVE Contributions
-
-**24 published CVEs** recognised through international CNAs. CVE acknowledgements under my name, **Jennofrie Daguil**.
-
-**By technology domain:** [Web & API Applications (10)](https://profexer.cloud/blog/?domain=web-api) · [Authentication & Identity (3)](https://profexer.cloud/blog/?domain=auth-identity) · [ICS / SCADA & Industrial (4)](https://profexer.cloud/blog/?domain=ics-scada) · [IoT & Embedded Systems (3)](https://profexer.cloud/blog/?domain=iot-embedded) · [Network & Communication Services (2)](https://profexer.cloud/blog/?domain=network-comms) · [Scientific & Data Software (2)](https://profexer.cloud/blog/?domain=scientific-data)
-
-| CVE (Official Record) | Finding (links to write-up) · CWE · CVSS v4.0 | Technology Domain | Repo |
-|---|---|---|---|
-| [CVE-2026-160838](https://www.cve.org/CVERecord?id=CVE-2026-160838) | [madong-admin-saas](https://profexer.cloud/blog/cve-2026-160838/) — Menu delete missing permission (`CWE-862` · **7.1 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/CVE-2026-160838) |
-| [CVE-2026-160839](https://www.cve.org/CVERecord?id=CVE-2026-160839) | [madong-admin](https://profexer.cloud/blog/cve-2026-160839/) — Unauthenticated config secret read (`CWE-862` · **8.7 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/CVE-2026-160839) |
-| [CVE-2026-160840](https://www.cve.org/CVERecord?id=CVE-2026-160840) | [FS PBX](https://profexer.cloud/blog/cve-2026-160840/) — Cross-tenant bulk domain deletion (`CWE-862` · **7.2 High**) | [Network & Comms](https://profexer.cloud/blog/?domain=network-comms) | [GitHub](https://github.com/jennofrie/CVE-2026-160840-PoC) |
-| [CVE-2026-160845](https://www.cve.org/CVERecord?id=CVE-2026-160845) | [kafe2](https://profexer.cloud/blog/cve-2026-160845/) — Unsafe CWD YAML config deserialization (`CWE-502` · **8.5 High**) | [Scientific & Data](https://profexer.cloud/blog/?domain=scientific-data) | [GitHub](https://github.com/jennofrie/CVE-2026-160845) |
-| [CVE-2026-160846](https://www.cve.org/CVERecord?id=CVE-2026-160846) | [CellProfiler](https://profexer.cloud/blog/cve-2026-160846/) — joblib classifier deserialization (`CWE-502` · **8.5 High**) | [Scientific & Data](https://profexer.cloud/blog/?domain=scientific-data) | [GitHub](https://github.com/jennofrie/CVE-2026-160846) |
-| [CVE-2026-160551](https://www.cve.org/CVERecord?id=CVE-2026-160551) | [SadFile](https://profexer.cloud/blog/cve-2026-160551/) — islogin() execution-after-redirect bypass (`CWE-698` · **9.3 Critical**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/CVE-2026-160551) |
-| [CVE-2026-160552](https://www.cve.org/CVERecord?id=CVE-2026-160552) | [canSnippet](https://profexer.cloud/blog/cve-2026-160552/) — Tags blind SQL injection (`CWE-89` · **8.7 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/CVE-2026-160552) |
-| [CVE-2026-160553](https://www.cve.org/CVERecord?id=CVE-2026-160553) | [Gossa](https://profexer.cloud/blog/cve-2026-160553/) — Hidden dotfile path bypass (`CWE-41` · **8.8 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/CVE-2026-160553) |
-| [CVE-2026-160554](https://www.cve.org/CVERecord?id=CVE-2026-160554) | [ZanborPanel](https://profexer.cloud/blog/cve-2026-160554/) — Zarinpal callback SQL injection (`CWE-89` · **8.7 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/CVE-2026-160554) |
-| [CVE-2026-160555](https://www.cve.org/CVERecord?id=CVE-2026-160555) | [brook-web](https://profexer.cloud/blog/cve-2026-160555/) — Unauthenticated command injection (`CWE-78` · **9.3 Critical**) | [Network & Comms](https://profexer.cloud/blog/?domain=network-comms) | [GitHub](https://github.com/jennofrie/CVE-2026-160555) |
-| [CVE-2026-160556](https://www.cve.org/CVERecord?id=CVE-2026-160556) | [omxremote](https://profexer.cloud/blog/cve-2026-160556/) — Path traversal file deletion (`CWE-22` · **8.8 High**) | [IoT & Embedded](https://profexer.cloud/blog/?domain=iot-embedded) | [GitHub](https://github.com/jennofrie/CVE-2026-160556) |
-| [CVE-2026-160557](https://www.cve.org/CVERecord?id=CVE-2026-160557) | [PyScada](https://profexer.cloud/blog/cve-2026-160557/) — Group-permission write bypass (`CWE-862` · **7.1 High**) | [ICS / SCADA](https://profexer.cloud/blog/?domain=ics-scada) | [GitHub](https://github.com/jennofrie/CVE-2026-160557) |
-| [CVE-2026-160558](https://www.cve.org/CVERecord?id=CVE-2026-160558) | [OSHMI](https://profexer.cloud/blog/cve-2026-160558/) — Double-decode local file read / SSRF (`CWE-180` · **8.7 High**) | [ICS / SCADA](https://profexer.cloud/blog/?domain=ics-scada) | [GitHub](https://github.com/jennofrie/CVE-2026-160558) |
-| [CVE-2026-160559](https://www.cve.org/CVERecord?id=CVE-2026-160559) | [OSHMI](https://profexer.cloud/blog/cve-2026-160559/) — Blind SQLi via tab whitespace (`CWE-89` · **6.9 Medium**) | [ICS / SCADA](https://profexer.cloud/blog/?domain=ics-scada) | [GitHub](https://github.com/jennofrie/CVE-2026-160559) |
-| [CVE-2026-160560](https://www.cve.org/CVERecord?id=CVE-2026-160560) | [iot-master](https://profexer.cloud/blog/cve-2026-160560/) — Arbitrary account credential reset (`CWE-862` · **8.7 High**) | [IoT & Embedded](https://profexer.cloud/blog/?domain=iot-embedded) | [GitHub](https://github.com/jennofrie/CVE-2026-160560) |
-| [CVE-2026-160561](https://www.cve.org/CVERecord?id=CVE-2026-160561) | [iot-master](https://profexer.cloud/blog/cve-2026-160561/) — Unauthenticated inline file upload (`CWE-306` · **6.9 Medium**) | [IoT & Embedded](https://profexer.cloud/blog/?domain=iot-embedded) | [GitHub](https://github.com/jennofrie/CVE-2026-160561) |
-| [CVE-2026-160445](https://www.cve.org/CVERecord?id=CVE-2026-160445) | [Mouthful](https://profexer.cloud/blog/cve-2026-160445/) — OAuth-only instance login bypass (`CWE-287` · **8.8 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/CVE-2026-160445) |
-| [CVE-2026-160446](https://www.cve.org/CVERecord?id=CVE-2026-160446) | [L-Shop](https://profexer.cloud/blog/cve-2026-160446/) — Payment callback forgery (`CWE-345` · **8.7 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/CVE-2026-160446) |
-| [CVE-2026-160219](https://www.cve.org/CVERecord?id=CVE-2026-160219) | [ScadaBR](https://profexer.cloud/blog/cve-2026-160219/) — HTTP Retriever SSRF (`CWE-918` · **8.3 High**) | [ICS / SCADA](https://profexer.cloud/blog/?domain=ics-scada) | [GitHub](https://github.com/jennofrie/CVE-2026-160219) |
-| [CVE-2026-160237](https://www.cve.org/CVERecord?id=CVE-2026-160237) | [PwnDrop](https://profexer.cloud/blog/cve-2026-160237/) — WebDAV PUT file truncation (`CWE-862` · **8.8 High**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/CVE-2026-160237) |
-| [CVE-2026-159417](https://www.cve.org/CVERecord?id=CVE-2026-159417) | [Convex Auth](https://profexer.cloud/blog/cve-2026-159417/) — Cross-channel OTP account takeover (`CWE-287` · **9.3 Critical**) | [Auth & Identity](https://profexer.cloud/blog/?domain=auth-identity) | [GitHub](https://github.com/jennofrie/CVE-2026-159417) |
-| [CVE-2026-159420](https://www.cve.org/CVERecord?id=CVE-2026-159420) | [Convex Auth](https://profexer.cloud/blog/cve-2026-159420/) — Sign-in rate-limit key bypass (`CWE-307` · **9.1 Critical**) | [Auth & Identity](https://profexer.cloud/blog/?domain=auth-identity) | [GitHub](https://github.com/jennofrie/CVE-2026-159420) |
-| [CVE-2026-159421](https://www.cve.org/CVERecord?id=CVE-2026-159421) | [Convex Auth](https://profexer.cloud/blog/cve-2026-159421/) — OTP brute-force unbound lookup (`CWE-307` · **9.1 Critical**) | [Auth & Identity](https://profexer.cloud/blog/?domain=auth-identity) | [GitHub](https://github.com/jennofrie/CVE-2026-159421) |
-| [CVE-2026-158826](https://www.cve.org/CVERecord?id=CVE-2026-158826) | [Flextype CMS](https://profexer.cloud/blog/cve-2026-158826/) — Entries REST API incorrect authorization (`CWE-863` · **5.3 Medium**) | [Web & API](https://profexer.cloud/blog/?domain=web-api) | [GitHub](https://github.com/jennofrie/cve-2026-158826) |
-
-<br/>
+¹ The CVE record credits the handle **Profex0r** rather than the full name.
+² GHSA-jrf4-9rqv-jq54, a follow-up advisory credited to another researcher, found the 0.0.98 fix incomplete. Upgrade to 0.0.100 or later. Details are in the [Convex section](#convex-auth-advisories).
+³ Fix committed upstream on 28 Dec 2026 ([5d8e771](https://github.com/PhiLFitters/kafe2/commit/5d8e771)). The latest release, v2.11.0, is still affected.
 
 ---
 
-## Convex Auth Technical Write-ups
+## Convex Auth advisories
 
-Technical write-ups for my three published advisories in `@convex-dev/auth` — all fixed upstream by the maintainer.
+Three advisories in `@convex-dev/auth`, each fixed by the maintainer (Nicolas Ettlin, credited as remediation developer on all three CVE records).
 
-### CVE-2026-159417 — Cross-Channel Parameter Confusion Account Takeover (Fixed)
+### CVE-2026-159417: cross-channel parameter confusion account takeover (fixed in 0.0.99)
 
 - **Package & scope:** `@convex-dev/auth` `< 0.0.99` (patched in `0.0.99`; official affected range per cveawg: `< 0.0.99`)
 - **Weakness & score:** `CWE-287` Improper Authentication · CVSS v4.0 **9.3 Critical** · CVSS v3.1 **9.1 Critical**
@@ -115,9 +82,7 @@ Fix commit [`a0474d3`](https://github.com/convex/convex-auth/commit/a0474d3b8fa2
 
 Upgrade with `npm install @convex-dev/auth@^0.0.99` and redeploy. Self-hosted and local deployments do not receive Convex cloud runtime mitigations and must upgrade the package dependency directly (modifying the library via patching tools also bypasses pattern mitigations).
 
-<br/>
-
-### CVE-2026-159420 — Sign-In Rate-Limit Key Bypass (Fixed)
+### CVE-2026-159420: sign-in rate-limit key bypass (fixed in 0.0.100)
 
 - **Package & scope:** `@convex-dev/auth` `< 0.0.100` (patched in `0.0.100`)
 - **Weakness & score:** `CWE-307` Improper Restriction of Excessive Authentication Attempts · CVSS v4.0 **9.1 Critical** · CVSS v3.1 **7.4 High**
@@ -137,13 +102,13 @@ Fix commit [`7a5faf91`](https://github.com/convex/convex-auth/commit/7a5faf91323
 
 Upgrade with `npm install @convex-dev/auth@^0.0.100` and redeploy. Cloud, self-hosted and local deployments run this code inside their own Convex deployment, so all must update the package dependency. Upstream also suggests reviewing `auth:signIn` call volume for unusual spikes.
 
-<br/>
-
-### CVE-2026-159421 — Unbound Verification-Code Brute Force via Rate-Limit Skip (Fixed)
+### CVE-2026-159421: unbound verification-code brute force via rate-limit skip (fixed in 0.0.98, completed in 0.0.100)
 
 - **Package & scope:** `@convex-dev/auth` `0.0.25` up to `< 0.0.98` (first installable fixed release: `0.0.98`)
 - **Weakness & score:** `CWE-307` Improper Restriction of Excessive Authentication Attempts · CVSS v4.0 **9.1 Critical** · CVSS v3.1 **7.4 High**
 - **References:** [Official CVE record](https://www.cve.org/CVERecord?id=CVE-2026-159421) · [GHSA-hmvv-g278-4x95](https://github.com/convex/convex-auth/security/advisories/GHSA-hmvv-g278-4x95) · [Fix commit 5a14a6d](https://github.com/convex/convex-auth/commit/5a14a6df2ef68bf6eead2a00d1df76c957af13ad) · [Full write-up](https://profexer.cloud/blog/cve-2026-159421/)
+
+> **Follow-up (added 30 Dec 2026):** the maintainer later published [GHSA-jrf4-9rqv-jq54](https://github.com/convex/convex-auth/security/advisories/GHSA-jrf4-9rqv-jq54), "incomplete fix for GHSA-hmvv-g278-4x95", credited to another researcher. It lists `>= 0.0.97, < 0.0.100` as vulnerable and `0.0.100` as patched. **Upgrade to 0.0.100 or later.** The original write-up below is unchanged.
 
 **Root cause**
 Three properties in `@convex-dev/auth` combined to allow unauthenticated brute force of low-entropy verification codes:
@@ -160,130 +125,45 @@ Fix commit [`5a14a6d`](https://github.com/convex/convex-auth/commit/5a14a6df2ef6
 
 Upgrade with `npm install @convex-dev/auth@^0.0.98` and use high-entropy custom token generators. Do not pin `0.0.97` — upstream published that tag to npm without build output, making `0.0.98` the first installable fixed release.
 
-<br/>
+---
+
+## Certifications
+
+Each entry links to the issuer's own verification page. Two issuers have no per-certificate URL. For SecOps Group certificates, enter the certificate ID and the first name **Jennofrie** at the validation page.
+
+| Credential | Issuer | Verify |
+|---|---|---|
+| Certified Professional Penetration Tester (eCPPT) | INE Security | [certs.ine.com](https://certs.ine.com/89ec98fb-ee5b-4118-a032-20dbb3a9d171) |
+| Web Application Penetration Tester eXtreme (eWPTX) | INE Security | [certs.ine.com](https://certs.ine.com/306cc982-e8bc-48ad-a600-4e530b4c1d80) |
+| Certified Active Directory Pentesting eXpert v2 (C-ADPenX), passed with Merit | The SecOps Group | [pentestingexams.com](https://pentestingexams.com/certificate-validation/), ID 12229879 |
+| Certified AppSec Pentester (CAPen), passed with Merit | The SecOps Group | [pentestingexams.com](https://pentestingexams.com/certificate-validation/), ID 12225617 |
+| Certified Red Team Analyst (CRTA) | CyberWarFare Labs | [labs.cyberwarfare.live](https://labs.cyberwarfare.live/credential/achievement/69fd6f31bda8afb3718ce6f2) |
+| Certified Active Directory Red Team Specialist (AD-RTS) | CyberWarFare Labs | [labs.cyberwarfare.live](https://labs.cyberwarfare.live/credential/achievement/6b2153e1ac50ea85f6effa8d) |
+| Certified Multi-Cloud Red Team Analyst (MCRTA) | CyberWarFare Labs | [labs.cyberwarfare.live](https://labs.cyberwarfare.live/credential/achievement/6a0242691b56196d1f23a2c8) |
+
+**AI security & red-team training**
+
+| Credential | Issuer | Verify |
+|---|---|---|
+| Certified Agentic AI Pentester (C-AgAIPen) | The SecOps Group | [pentestingexams.com](https://pentestingexams.com/certificate-validation/), ID 12246112 |
+| Offensive Cyber Operations with AI (OCO-AI) | CyberWarFare Labs | [labs.cyberwarfare.live](https://labs.cyberwarfare.live/credential/achievement/6b21ca21f35c64680ada0188) |
 
 ---
 
-## Full Write-ups and PoC
+## Independent indexes and coverage
 
-<div align="center">
+These public indexes list every CVE that credits a given name. They update on their own, so their counts can trail new publications by a few days.
 
-[![Research Site](https://img.shields.io/badge/profexer.cloud-Visit_Research_Site-f85149?style=for-the-badge&labelColor=0d1117)](https://profexer.cloud)
-&nbsp;
-[![CVE Write-ups](https://img.shields.io/badge/24_CVE_Write--ups-Open_Blog-58a6ff?style=for-the-badge&labelColor=0d1117)](https://profexer.cloud/blog/)
-
-</div>
-
-> Proof-of-concept demonstrations, exploitation walkthroughs and complete technical write-ups for all 24 published CVEs are hosted on my research site — **[profexer.cloud](https://profexer.cloud/)**. Open any CVE from the table above or browse the **[CVE blog](https://profexer.cloud/blog/)** by technology domain. Public per-CVE GitHub repositories are linked in the **Repo** column above.
-
-<br/>
+- **GCVE:** [Jennofrie Daguil](https://db.gcve.eu/credits/Jennofrie%20Daguil) · [Profex0r](https://db.gcve.eu/credits/Profex0r)
+- **CIRCL Vulnerability-Lookup:** [Jennofrie Daguil](https://cve.circl.lu/credits/Jennofrie%20Daguil) · [Profex0r](https://cve.circl.lu/credits/Profex0r)
+- **Third-party analysis:** [Rescana on the Convex Auth account-takeover advisories](https://www.rescana.com/post/convex-auth-account-takeover-phone-sign-in-verification-code-brute-force-upgrade-now)
 
 ---
 
-## Technical Focus & Certifications
+## Disclosure
 
-My technical focus spans these complementary offensive security areas:
+I report vulnerabilities privately first, normally through the vendor's security contact or a GitHub security advisory, with a 90-day default disclosure window. Full policy: [profexer.cloud/disclosure](https://profexer.cloud/disclosure).
 
-- **Red Team Operations & Active Directory**  
-  Internal network security assessments, Active Directory attack-path analysis, multi-cloud security and practical enterprise adversary simulations.  
-  `C-ADPenX` · `AD-RTS` · `eCPPTv3` · `CRTA` · `MCRTA`
+## Contact
 
-- **Web & API Application Security**  
-  In-depth application security assessments, focusing on authentication, authorisation, access control and business logic vulnerabilities.  
-  `eWPTXv3` · `WEB-RTA` · `API-RTA` · `CAPen`
-
-- **AI & Agentic AI Security**  
-  Offensive security testing and adversarial evaluation of AI/ML applications and agentic systems.  
-  `C-AgAIPen` · `AI-RTA` · `OCO-AI`
-
-- **Independent Vulnerability Research**  
-  Source-code and bytecode auditing security research, isolated laboratory validation, reproducible proof-of-concept development, technical documentation and responsible vulnerability disclosure.
-
-<br/>
-
----
-
-## Tradecraft
-
-<div align="center">
-
-![Red Team Operations](https://img.shields.io/badge/Red_Team_Operations-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Web Application Security](https://img.shields.io/badge/Web_Application_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![API Security](https://img.shields.io/badge/API_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![AI Security](https://img.shields.io/badge/AI_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Vulnerability Research](https://img.shields.io/badge/Vulnerability_Research-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Source Code Auditing](https://img.shields.io/badge/Source_Code_Auditing-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Windows Internals](https://img.shields.io/badge/Windows_Internals-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Payload Obfuscation](https://img.shields.io/badge/Payload_Obfuscation-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![Detection Engineering](https://img.shields.io/badge/Detection_Engineering-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-![ICS Security](https://img.shields.io/badge/ICS_Security-0d1117?style=flat-square&color=0d1117&labelColor=0d1117)
-
-<br/>
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=58a6ff)
-![Rust](https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=f85149)
-![Go](https://img.shields.io/badge/Go-0d1117?style=flat-square&logo=go&logoColor=00ADD8)
-![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=58a6ff)
-![C%23](https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=csharp&logoColor=9b59b6)
-![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=58a6ff)
-![PowerShell](https://img.shields.io/badge/PowerShell-0d1117?style=flat-square&logo=powershell&logoColor=58a6ff)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0d1117?style=flat-square&logo=kalilinux&logoColor=58a6ff)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
-
-</div>
-
-<br/>
-
----
-
-## Research Impact
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Published_CVEs-24-f85149?style=flat-square&labelColor=0d1117&color=f85149" alt="24 Published CVEs"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Critical_CVSS_v4-5-f85149?style=flat-square&labelColor=0d1117" alt="5 Critical CVSS v4.0"/>
-&nbsp;
-<img src="https://img.shields.io/badge/High_CVSS_v4-16-d29922?style=flat-square&labelColor=0d1117" alt="16 High CVSS v4.0"/>
-&nbsp;
-<img src="https://img.shields.io/badge/High_or_Critical-87.5%25-3fb950?style=flat-square&labelColor=0d1117" alt="87.5% High or Critical"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Max_CVSS_v3.1-9.8-58a6ff?style=flat-square&labelColor=0d1117" alt="Max CVSS v3.1 9.8"/>
-
-</div>
-
-| Domain | Verified Research Impact |
-|---|---|
-| **Authentication & Identity Frameworks** | **3 Critical advisories** in `@convex-dev/auth` (`9.3`, `9.1` and `9.1` CVSS v4.0) — GHSA-tracked and fixed upstream. Full technical write-ups included [above](#convex-auth-technical-write-ups). |
-| **Web, SaaS & API Applications** | **10 published CVEs** including Critical execution-after-redirect authentication bypass in SadFile (`9.3`), payment callback forgery in L-Shop, and multi-tenant admin authorization flaws. [Browse domain →](https://profexer.cloud/blog/?domain=web-api) |
-| **ICS / SCADA & Industrial** | **4 published CVEs** across ScadaBR, PyScada and OSHMI (substation HMI) — SSRF, group-permission write bypass, double-decode file read and blind SQL injection. [Browse domain →](https://profexer.cloud/blog/?domain=ics-scada) |
-| **IoT, VoIP & Network Services** | **5 published CVEs** spanning iot-master credential-reset and upload flaws, FS PBX cross-tenant domain deletion, brook-web proxy backend exposure and omxremote traversal. [Browse IoT](https://profexer.cloud/blog/?domain=iot-embedded) · [Browse Network/VoIP](https://profexer.cloud/blog/?domain=network-comms) |
-| **Scientific & Data Software** | **2 published CVEs** (both `8.5` High CVSS v4.0) — unsafe YAML `ConfigLoader` code execution in kafe2 and `joblib.load` model deserialization code execution in CellProfiler. [Browse domain →](https://profexer.cloud/blog/?domain=scientific-data) |
-
-<br/>
-
----
-
-## Connect
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/profexer.cloud-0d1117?style=flat-square&logo=googlechrome&logoColor=f85149)](https://profexer.cloud)
-&nbsp;
-[![Portfolio](https://img.shields.io/badge/profexor2.netlify.app-0d1117?style=flat-square&logo=netlify&logoColor=f85149)](https://profexor2.netlify.app)
-&nbsp;
-[![Web3](https://img.shields.io/badge/refyn.eth-0d1117?style=flat-square&logo=ethereum&logoColor=58a6ff)](https://www.refyn.eth)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/jennofrie-0d1117?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/jennofrie)
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:f85149&height=100&section=footer" width="100%"/>
-</div>
-
-<!-- profile README for github.com/jennofrie -->
+Use the contact details on the [disclosure page](https://profexer.cloud/disclosure), or message me on [LinkedIn](https://www.linkedin.com/in/jennofrie-daguil-194198398).
