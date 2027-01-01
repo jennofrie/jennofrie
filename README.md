@@ -1,3 +1,4 @@
+<!-- PROFILE GUARD: The Mr Robot GIF (./banner.gif) and banner.gif file must remain in jennofrie/README.md on every update. Never remove. -->
 <div align="center">
   <img src="./banner.gif" width="100%"/>
 </div>
